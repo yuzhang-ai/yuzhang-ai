@@ -22,9 +22,7 @@ AI 产品经理：一边把设计和动效的判断写成 coding agent 能执行
 | **做出来的东西** | | |
 | [melovista](https://github.com/yuzhang-ai/melovista) | 琴窗 MeloVista：一扇窗，一架琴，六个音区。沉浸式浏览器钢琴，键盘覆盖 C1–B6，支持自定义窗景、MIDI、练习与竖屏录制 | [弹一下](https://melovista.vercel.app/) |
 | [OAIOIL.github.io](https://github.com/yuzhang-ai/OAIOIL.github.io) | 个人网站与作品集。从一座切片雕塑出发，暖白石材、香槟金与纸张肌理，配现代排版和交互 | [oaioil.cn](https://oaioil.cn/) |
-| [blackhole-explorer](https://github.com/yuzhang-ai/blackhole-explorer) | 实时浏览器黑洞渲染：Schwarzschild 测地线查找表加吸积盘流动气体，WebGL / WebGPU，单个 HTML 文件 | [README](https://github.com/yuzhang-ai/blackhole-explorer#readme) |
-| **底层试验** | | |
-| [harness](https://github.com/yuzhang-ai/harness) | 鲸码 WhaleCode：面向 DeepSeek 的本地代码 agent harness。模型负责理解和建议，运行时负责工具边界、Action Gate、停止条件和可审查的 session 产物 | [README](https://github.com/yuzhang-ai/harness#readme) |
+| [blackhole-explorer](https://github.com/yuzhang-ai/blackhole-explorer) | 视界 · Event Horizon：实时浏览器黑洞渲染。Schwarzschild 测地线查找表加吸积盘流动气体，WebGL2，写实、梵高、水墨三种画法可动态切换，无需构建、不依赖第三方库 | [在线体验](https://yuzhang-ai.github.io/blackhole-explorer/) |
 
 ## English
 
@@ -43,8 +41,6 @@ AI product manager in Beijing. Designer before, product now, with AI in the loop
 | **Things built** | | |
 | [melovista](https://github.com/yuzhang-ai/melovista) | MeloVista: one window, one piano, six registers. An immersive browser piano, keyboard-playable from C1 to B6, with custom window scenes, MIDI, practice mode and vertical recording | [Play](https://melovista.vercel.app/) |
 | [OAIOIL.github.io](https://github.com/yuzhang-ai/OAIOIL.github.io) | Personal site and portfolio. Starts from a sliced sculpture: warm-white stone, champagne gold and paper grain with modern typography and interaction | [oaioil.cn](https://oaioil.cn/) |
-| [blackhole-explorer](https://github.com/yuzhang-ai/blackhole-explorer) | Real-time black hole rendering in the browser: a Schwarzschild geodesic lookup table plus flowing accretion-disk gas, WebGL / WebGPU, a single HTML file | [README](https://github.com/yuzhang-ai/blackhole-explorer#readme) |
-| **Lower-level experiments** | | |
-| [harness](https://github.com/yuzhang-ai/harness) | WhaleCode: a local coding-agent harness for DeepSeek. The model understands and proposes; the runtime owns tool boundaries, the Action Gate, stop conditions and reviewable session artifacts | [README](https://github.com/yuzhang-ai/harness#readme) |
+| [blackhole-explorer](https://github.com/yuzhang-ai/blackhole-explorer) | Event Horizon: a real-time black hole in the browser. A Schwarzschild geodesic lookup table plus flowing accretion-disk gas on WebGL2, with three paintings (physical, Van Gogh, ink wash) you can switch between live. No build step, no third-party libraries | [Live demo](https://yuzhang-ai.github.io/blackhole-explorer/) |
 
 <p align="right"><sub>Header is a hand-written SVG with SMIL typing; <code>assets/gen.py</code> regenerates it.</sub></p>
