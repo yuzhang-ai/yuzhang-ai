@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="张禹 Yu Zhang · AI-augmented product manager" width="900">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3e5c0b5">
+  <img src="assets/header-light.svg?v=3e5c0b5" alt="张禹 Yu Zhang · AI-augmented product manager" width="900">
 </picture>
 
 <p align="right"><a href="#english">English</a> · <a href="#简体中文">简体中文</a></p>
