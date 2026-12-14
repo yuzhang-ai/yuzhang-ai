@@ -7,40 +7,54 @@
 
 ## 简体中文
 
-AI 产品经理：一边把设计和动效的判断写成 coding agent 能执行的 skill，一边每天出一期 AI 日报。作品和更多内容在 [oaioil.cn](https://oaioil.cn/)。
+我是张禹，做过设计，现在做 AI 产品。做页面时，我会反复推敲第一眼该让人看到什么，转场该在哪一刻停下来。我把这些判断写成编程智能体能用的设计指南和动效示例，再放进自己的作品里检验。
 
-> 读的顺序：想看怎么让 agent 做出有设计感的页面，先看 [codex-ui-designer-kit](https://github.com/yuzhang-ai/codex-ui-designer-kit) 和 [web-animation-skill](https://github.com/yuzhang-ai/web-animation-skill)；想看这套方法做出来的东西，看 [琴窗 MeloVista](https://melovista.vercel.app/) 和 [AI 每日简报](https://yuzhang-ai.github.io/ai-daily/)。
+### 最近在做 · 审美笔记
 
-| 项目 | 做什么 | 看 |
-|---|---|---|
-| **给 coding agent 的 skill** | | |
-| [codex-ui-designer-kit](https://github.com/yuzhang-ai/codex-ui-designer-kit) | 让没有设计经验的人，用 Codex 把产品想法或粗糙 demo 做成清楚、一致、可操作的页面。含设计工作流、真实案例与验收指南 | [README](https://github.com/yuzhang-ai/codex-ui-designer-kit#readme) |
-| [web-animation-skill](https://github.com/yuzhang-ai/web-animation-skill) | 教 AI 编码助手做「像设计过的」网页动效：工具怎么选、时长和缓动怎么定、无障碍和清理规则。覆盖 GSAP、Framer Motion、Motion One、Anime.js、Rive、Lottie、D3、Three.js、CSS | [在线 demo](https://yuzhang-ai.github.io/web-animation-skill/) |
-| [ai-video-transcriber](https://github.com/yuzhang-ai/ai-video-transcriber) | 抖音、B 站分 P 和本地音视频的长视频转写 skill：逐字稿、时间戳、SRT、JSONL，一小时以上的视频默认走本地 ASR，保留可回听的证据 | [README](https://github.com/yuzhang-ai/ai-video-transcriber#readme) |
-| **每天在跑的** | | |
-| [ai-daily](https://github.com/yuzhang-ai/ai-daily) | AI 每日简报：每天 3 条要闻、几条快讯、2–3 个开源项目，中英双语。采集、去重、打分、核实的全流程写成了 skill，由 bot 每天早上跑一遍，人审 PR 后发布 | [今天这期](https://yuzhang-ai.github.io/ai-daily/) |
-| **做出来的东西** | | |
-| [melovista](https://github.com/yuzhang-ai/melovista) | 琴窗 MeloVista：一扇窗，一架琴，六个音区。沉浸式浏览器钢琴，键盘覆盖 C1–B6，支持自定义窗景、MIDI、练习与竖屏录制 | [弹一下](https://melovista.vercel.app/) |
-| [OAIOIL.github.io](https://github.com/yuzhang-ai/OAIOIL.github.io) | 个人网站与作品集。从一座切片雕塑出发，暖白石材、香槟金与纸张肌理，配现代排版和交互 | [oaioil.cn](https://oaioil.cn/) |
-| [blackhole-explorer](https://github.com/yuzhang-ai/blackhole-explorer) | 视界 · Event Horizon：实时浏览器黑洞渲染。Schwarzschild 测地线查找表加吸积盘流动气体，WebGL2，写实、梵高、水墨三种画法可动态切换，无需构建、不依赖第三方库 | [在线体验](https://yuzhang-ai.github.io/blackhole-explorer/) |
+我想把收藏夹里那些「以后做设计能用上」的东西，变成一座可以走进去的展廊。第一期从包豪斯出发，把海报、家具、网页和片头放到一起看。逛完还可以自己设计一张音乐节购票页。
+
+**[走进展廊](https://yuzhang-ai.github.io/Style-Notion/)**　·　[直接看包豪斯](https://yuzhang-ai.github.io/Style-Notion/2026-12-11.html)　·　[项目源码](https://github.com/yuzhang-ai/Style-Notion)
+
+### 其他作品
+
+- **[琴窗 MeloVista](https://melovista.vercel.app/)**　选一扇喜欢的窗景，用键盘或 MIDI 弹一段钢琴。[源码](https://github.com/yuzhang-ai/melovista)
+- **[视界 Event Horizon](https://yuzhang-ai.github.io/blackhole-explorer/)**　在写实、梵高和水墨之间切换，看同一个黑洞的三种画法。[源码](https://github.com/yuzhang-ai/blackhole-explorer)
+- **[AI 每日简报](https://yuzhang-ai.github.io/ai-daily/)**　每天选三条要闻和几个开源项目。机器人采集、去重和整理，人审后发布。[工作流](https://github.com/yuzhang-ai/ai-daily)
+- **[个人网站](https://oaioil.cn/)**　从一座切片雕塑开始，逛逛我的作品集。[源码](https://github.com/yuzhang-ai/OAIOIL.github.io)
+
+### 给创作者和编程智能体的工具
+
+| 项目 | 适合什么时候用 |
+| --- | --- |
+| [codex-ui-designer-kit](https://github.com/yuzhang-ai/codex-ui-designer-kit) | 手上只有产品想法或粗糙原型，想用 Codex 理顺信息层级、布局和交互。 |
+| [web-animation-skill](https://github.com/yuzhang-ai/web-animation-skill) | 给页面加动效之前，先对照[在线示例](https://yuzhang-ai.github.io/web-animation-skill/)挑节奏和缓动。 |
+| [ai-video-transcriber](https://github.com/yuzhang-ai/ai-video-transcriber) | 把长视频转成带时间戳的逐字稿和字幕，方便回到原片核对。 |
+| [rea-video-max](https://github.com/yuzhang-ai/rea-video-max) | 拆解知识视频和创作者账号，逐帧查看画面。基于 [rea-video](https://github.com/JuneYaooo/rea-video) 扩展。 |
 
 ## English
 
-AI product manager in Beijing. Designer before, product now, with AI in the loop: I write the judgment calls of design and motion down as skills that coding agents can follow, and I publish an AI daily brief every morning. Portfolio and more at [oaioil.cn](https://oaioil.cn/).
+I'm Yu Zhang, a designer turned AI product manager. What should catch your eye first? How long can a transition last before you start waiting for it to end? I turn decisions like these into design guidelines and motion examples for coding agents, then try them in my own projects.
 
-> Where to start: for how an agent is taught to produce pages that look designed, read [codex-ui-designer-kit](https://github.com/yuzhang-ai/codex-ui-designer-kit) and [web-animation-skill](https://github.com/yuzhang-ai/web-animation-skill); for what that method produces, open [MeloVista](https://melovista.vercel.app/) and the [AI Daily Brief](https://yuzhang-ai.github.io/ai-daily/en/).
+### In the works · Style Notion
 
-| Project | What it does | Open |
-|---|---|---|
-| **Skills for coding agents** | | |
-| [codex-ui-designer-kit](https://github.com/yuzhang-ai/codex-ui-designer-kit) | Lets people with no design background turn a product idea or a rough demo into clear, consistent, usable pages with Codex. Design workflow, worked cases and an acceptance guide | [README](https://github.com/yuzhang-ai/codex-ui-designer-kit#readme) |
-| [web-animation-skill](https://github.com/yuzhang-ai/web-animation-skill) | Teaches an AI coding assistant to build web motion that feels designed: the right tool, deliberate timing and easing, accessibility and cleanup rules. Covers GSAP, Framer Motion, Motion One, Anime.js, Rive, Lottie, D3, Three.js and CSS | [Live demos](https://yuzhang-ai.github.io/web-animation-skill/) |
-| [ai-video-transcriber](https://github.com/yuzhang-ai/ai-video-transcriber) | Long-video transcription skill for Douyin, multi-part Bilibili and local media: transcripts, timestamps, SRT, JSONL. Hour-plus videos run through local ASR by default, keeping evidence you can replay | [README](https://github.com/yuzhang-ai/ai-video-transcriber/blob/main/README_en.md) |
-| **Running every day** | | |
-| [ai-daily](https://github.com/yuzhang-ai/ai-daily) | AI Daily Brief: three top stories, a few briefs and two or three open-source picks a day, in Chinese and English. Collection, dedup, scoring and verification are written as a skill a bot runs each morning; a human reviews the PR before it ships | [Today's issue](https://yuzhang-ai.github.io/ai-daily/en/) |
-| **Things built** | | |
-| [melovista](https://github.com/yuzhang-ai/melovista) | MeloVista: one window, one piano, six registers. An immersive browser piano, keyboard-playable from C1 to B6, with custom window scenes, MIDI, practice mode and vertical recording | [Play](https://melovista.vercel.app/) |
-| [OAIOIL.github.io](https://github.com/yuzhang-ai/OAIOIL.github.io) | Personal site and portfolio. Starts from a sliced sculpture: warm-white stone, champagne gold and paper grain with modern typography and interaction | [oaioil.cn](https://oaioil.cn/) |
-| [blackhole-explorer](https://github.com/yuzhang-ai/blackhole-explorer) | Event Horizon: a real-time black hole in the browser. A Schwarzschild geodesic lookup table plus flowing accretion-disk gas on WebGL2, with three paintings (physical, Van Gogh, ink wash) you can switch between live. No build step, no third-party libraries | [Live demo](https://yuzhang-ai.github.io/blackhole-explorer/) |
+A walkable gallery for the references I keep bookmarking for future designs. The first issue explores the Bauhaus through posters, furniture, websites and opening titles. There's a workshop where you can design your own festival ticketing page.
 
-<p align="right"><sub>Header is a hand-written SVG with SMIL typing; <code>assets/gen.py</code> regenerates it.</sub></p>
+**[Enter the gallery](https://yuzhang-ai.github.io/Style-Notion/)** · [Explore the Bauhaus issue](https://yuzhang-ai.github.io/Style-Notion/2026-12-11.html) · [Source](https://github.com/yuzhang-ai/Style-Notion)
+
+### Selected work
+
+- **[MeloVista](https://melovista.vercel.app/)** — Pick a window view and play the piano with a keyboard or MIDI controller. [Source](https://github.com/yuzhang-ai/melovista)
+- **[Event Horizon](https://yuzhang-ai.github.io/blackhole-explorer/)** — Switch between realistic, Van Gogh and ink wash renderings of the same black hole. [Source](https://github.com/yuzhang-ai/blackhole-explorer)
+- **[AI Daily Brief](https://yuzhang-ai.github.io/ai-daily/en/)** — Three lead stories and a handful of open-source picks. A bot gathers and deduplicates the news, then a human reviews each edition. [Workflow](https://github.com/yuzhang-ai/ai-daily)
+- **[Portfolio](https://oaioil.cn/)** — A tour of my work that begins with a sliced sculpture. [Source](https://github.com/yuzhang-ai/OAIOIL.github.io)
+
+### Tools for creators and coding agents
+
+| Project | When to use it |
+| --- | --- |
+| [codex-ui-designer-kit](https://github.com/yuzhang-ai/codex-ui-designer-kit) | Turn an idea or a rough prototype into a working interface with Codex. |
+| [web-animation-skill](https://github.com/yuzhang-ai/web-animation-skill) | Compare timing and easing in [live demos](https://yuzhang-ai.github.io/web-animation-skill/) before choosing a motion pattern. |
+| [ai-video-transcriber](https://github.com/yuzhang-ai/ai-video-transcriber/blob/main/README_en.md) | Generate transcripts and subtitles with timestamps you can check against the original video. |
+| [rea-video-max](https://github.com/yuzhang-ai/rea-video-max) | Study educational videos frame by frame and compare work across a channel. Built on [rea-video](https://github.com/JuneYaooo/rea-video). |
+
+<p align="right"><sub>Header is a hand-written SVG with a typing animation generated by <code>assets/gen.py</code>.</sub></p>

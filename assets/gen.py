@@ -13,8 +13,9 @@ W, H = 900, 230
 
 PHRASES = [
     "AI-augmented product manager",
-    "writes skills that teach coding agents taste",
-    "ships an AI daily brief, every morning",
+    "builds Style Notion, a gallery you can walk through",
+    "writes design and motion skills for coding agents",
+    "publishes an AI brief every morning",
     "stay hungry, stay foolish",
 ]
 FS = 21            # typed line font size
