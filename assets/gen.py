@@ -133,7 +133,7 @@ def build(theme):
 
 <g opacity="0">
   <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="1.8s" fill="freeze"/>
-  <text class="meta" x="{X0}" y="{H - 30}">Beijing · oaioil.cn · yuzhang-ai.github.io/ai-daily</text>
+  <text class="meta" x="{X0}" y="{H - 30}">oaioil.cn · yuzhang-ai.github.io/Style-Notion/ · yuzhang-ai.github.io/ai-daily/</text>
 </g>
 </svg>
 '''
