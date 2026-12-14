@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="186" viewBox="0 0 900 186" role="img" aria-label="张禹 Yu Zhang — Forward Deployed Engineer (FDE)">
+<style>
+  .name { font: 600 44px/1 Georgia, "Iowan Old Style", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif; fill: #2e2a27; letter-spacing: .5px; }
+  .latin { font: 400 22px/1 Georgia, "Iowan Old Style", serif; fill: #62594e; letter-spacing: 1.5px; }
+  .typed { font: 400 20px/1 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: #2e2a27; }
+  .meta { font: 400 16px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #62594e; letter-spacing: .6px; }
+  .caret { fill: #b49367; }
+  .prompt { font: 400 20px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: #b49367; }
+</style>
+<defs>
+  <filter id="paper" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 0.035 0"/>
+  </filter>
+  <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="52" x2="472" y1="0" y2="0">
+    <stop offset="0" stop-color="#b49367"/>
+    <stop offset=".7" stop-color="#b49367"/>
+    <stop offset="1" stop-color="#b49367" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="c0"><rect x="52" y="123" height="30" width="0"><animate attributeName="width" values="0;0;385.28;385.28;0;0" keyTimes="0;0;0.0733;0.1524;0.1711;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath><clipPath id="c1"><rect x="52" y="123" height="30" width="0"><animate attributeName="width" values="0;0;481.6;481.6;0;0" keyTimes="0;0.194;0.2857;0.3648;0.3835;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="52" y="123" height="30" width="0"><animate attributeName="width" values="0;0;397.32;397.32;0;0" keyTimes="0;0.4064;0.482;0.5611;0.5798;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath><clipPath id="c3"><rect x="52" y="123" height="30" width="0"><animate attributeName="width" values="0;0;517.72;517.72;0;0" keyTimes="0;0.6027;0.7012;0.7803;0.7991;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath><clipPath id="c4"><rect x="52" y="123" height="30" width="0"><animate attributeName="width" values="0;0;301;301;0;0" keyTimes="0;0.822;0.8792;0.9584;0.9771;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect width="900" height="186" rx="14" fill="#fffaf0"/>
+<rect width="900" height="186" rx="14" filter="url(#paper)"/>
+<rect x=".5" y=".5" width="899" height="185" rx="13.5" fill="none" stroke="#e7dcc6"/>
+
+<g>
+  <text class="name" x="52" y="79">张禹</text>
+  <text class="latin" x="165" y="77">Yu Zhang</text>
+  <text class="meta" x="306" y="75">FDE · Forward Deployed Engineer</text>
+</g>
+<rect x="52" y="99" width="0" height="1.5" fill="url(#rule)">
+  <animate attributeName="width" from="0" to="420" dur="1.1s" begin=".5s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1"/>
+</rect>
+
+<g opacity="0">
+  <animate attributeName="opacity" from="0" to="1" dur=".6s" begin="1.3s" fill="freeze"/>
+  <text class="prompt" x="30" y="143">›</text>
+  <text class="typed" textLength="385.28" lengthAdjust="spacingAndGlyphs" x="52" y="143" clip-path="url(#c0)">Previously worked on AI products</text><rect class="caret" x="52" y="125" width="2" height="24" opacity="0"><animate attributeName="x" values="52;52;440.28;440.28;52;52" keyTimes="0;0;0.0733;0.1524;0.1711;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0;0.0733;0.1524;0.1711;1" dur="24.015s" calcMode="discrete" repeatCount="indefinite"/></rect><text class="typed" textLength="481.6" lengthAdjust="spacingAndGlyphs" x="52" y="143" clip-path="url(#c1)">Building Style Notion, a visual notebook</text><rect class="caret" x="52" y="125" width="2" height="24" opacity="0"><animate attributeName="x" values="52;52;536.6;536.6;52;52" keyTimes="0;0.194;0.2857;0.3648;0.3835;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.194;0.2857;0.3648;0.3835;1" dur="24.015s" calcMode="discrete" repeatCount="indefinite"/></rect><text class="typed" textLength="397.32" lengthAdjust="spacingAndGlyphs" x="52" y="143" clip-path="url(#c2)">Exploring light, motion and sound</text><rect class="caret" x="52" y="125" width="2" height="24" opacity="0"><animate attributeName="x" values="52;52;452.32;452.32;52;52" keyTimes="0;0.4064;0.482;0.5611;0.5798;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.4064;0.482;0.5611;0.5798;1" dur="24.015s" calcMode="discrete" repeatCount="indefinite"/></rect><text class="typed" textLength="517.72" lengthAdjust="spacingAndGlyphs" x="52" y="143" clip-path="url(#c3)">Making tools for creators and coding agents</text><rect class="caret" x="52" y="125" width="2" height="24" opacity="0"><animate attributeName="x" values="52;52;572.72;572.72;52;52" keyTimes="0;0.6027;0.7012;0.7803;0.7991;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.6027;0.7012;0.7803;0.799;1" dur="24.015s" calcMode="discrete" repeatCount="indefinite"/></rect><text class="typed" textLength="301" lengthAdjust="spacingAndGlyphs" x="52" y="143" clip-path="url(#c4)">stay hungry, stay foolish</text><rect class="caret" x="52" y="125" width="2" height="24" opacity="0"><animate attributeName="x" values="52;52;356;356;52;52" keyTimes="0;0.822;0.8792;0.9584;0.9771;1" dur="24.015s" calcMode="linear" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0;0" keyTimes="0;0.822;0.8792;0.9584;0.9771;1" dur="24.015s" calcMode="discrete" repeatCount="indefinite"/></rect>
+  <rect class="caret" x="52" y="125" width="2" height="24" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0;1;0" keyTimes="0;0.1711;0.194;0.3835;0.4064;0.5798;0.6027;0.7991;0.822;0.9771;1" dur="24.015s" calcMode="discrete" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
+</g>
+
+<g transform="translate(788 93)" stroke="#b49367" fill="none">
+  <circle r="68" opacity=".44"/>
+  <circle r="63" stroke-width="3" pathLength="120" stroke-dasharray=".42 2.58" opacity=".74"/>
+  <path d="M-90 0H90 M0 -78V78" stroke-width=".7" opacity=".6"/>
+  <ellipse rx="79" ry="29" transform="rotate(-54)" opacity=".73"/><ellipse rx="79" ry="29" transform="rotate(-36)" opacity=".73"/><ellipse rx="79" ry="29" transform="rotate(-18)" opacity=".73"/><ellipse rx="79" ry="29" transform="rotate(0)" opacity=".73"/><ellipse rx="79" ry="29" transform="rotate(18)" opacity=".73"/><ellipse rx="79" ry="29" transform="rotate(36)" opacity=".73"/><ellipse rx="79" ry="29" transform="rotate(54)" opacity=".73"/>
+  <circle r="6" fill="#b49367" stroke="none"/>
+  <circle r="4.5" cx="46" cy="-50" fill="#2e2a27" stroke="none"/>
+</g>
+</svg>

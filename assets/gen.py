@@ -9,18 +9,18 @@ width tracks the glyphs.
 import pathlib
 
 OUT = pathlib.Path(__file__).resolve().parent
-W, H = 900, 230
+W, H = 900, 186
 
 PHRASES = [
-    "AI-augmented product manager",
-    "builds Style Notion, a gallery you can walk through",
-    "writes design and motion skills for coding agents",
-    "publishes an AI brief every morning",
+    "Previously worked on AI products",
+    "Building Style Notion, a visual notebook",
+    "Exploring light, motion and sound",
+    "Making tools for creators and coding agents",
     "stay hungry, stay foolish",
 ]
-FS = 21            # typed line font size
+FS = 20            # typed line font size
 CW = FS * 0.602    # monospace advance ≈ 0.6em (Menlo / SF Mono / Consolas)
-X0 = 72            # left margin
+X0 = 52            # left margin
 TYPE_PER_CHAR, HOLD, ERASE, GAP = 0.055, 1.9, 0.45, 0.55
 
 THEMES = {
@@ -50,7 +50,7 @@ def timeline():
 def build(theme):
     c = THEMES[theme]
     segs, total = timeline()
-    y_typed = 158
+    y_typed = 143
     parts = []
     defs = []
     for i, (p, (a, b, cc, d, e)) in enumerate(zip(PHRASES, segs)):
@@ -64,7 +64,7 @@ def build(theme):
             f'calcMode="linear" repeatCount="indefinite"/></rect></clipPath>'
         )
         parts.append(
-            f'<text class="typed" x="{X0}" y="{y_typed}" clip-path="url(#c{i})">{p}</text>'
+            f'<text class="typed" textLength="{f(w)}" lengthAdjust="spacingAndGlyphs" x="{X0}" y="{y_typed}" clip-path="url(#c{i})">{p}</text>'
         )
         # caret follows the typed edge, visible only inside this phrase's window
         vals_x = f"{f(X0)};{f(X0)};{f(X0 + w + 3)};{f(X0 + w + 3)};{f(X0)};{f(X0)}"
@@ -90,12 +90,12 @@ def build(theme):
         f'</rect>'
     )
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="张禹 Yu Zhang — AI-augmented product manager">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="张禹 Yu Zhang — Forward Deployed Engineer (FDE)">
 <style>
   .name {{ font: 600 44px/1 Georgia, "Iowan Old Style", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", serif; fill: {c["ink"]}; letter-spacing: .5px; }}
   .latin {{ font: 400 22px/1 Georgia, "Iowan Old Style", serif; fill: {c["muted"]}; letter-spacing: 1.5px; }}
   .typed {{ font: 400 {FS}px/1 ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: {c["ink"]}; }}
-  .meta {{ font: 400 13px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: {c["muted"]}; letter-spacing: .6px; }}
+  .meta {{ font: 400 16px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: {c["muted"]}; letter-spacing: .6px; }}
   .caret {{ fill: {c["gold"]}; }}
   .prompt {{ font: 400 {FS}px/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; fill: {c["gold"]}; }}
 </style>
@@ -115,12 +115,12 @@ def build(theme):
 <rect width="{W}" height="{H}" rx="14" filter="url(#paper)"/>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="13.5" fill="none" stroke="{c["rule"]}"/>
 
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" dur=".9s" begin=".1s" fill="freeze"/>
-  <text class="name" x="{X0}" y="86">张禹</text>
-  <text class="latin" x="{X0 + 118}" y="86">Yu Zhang</text>
+<g>
+  <text class="name" x="{X0}" y="79">张禹</text>
+  <text class="latin" x="{X0 + 113}" y="77">Yu Zhang</text>
+  <text class="meta" x="{X0 + 254}" y="75">FDE · Forward Deployed Engineer</text>
 </g>
-<rect x="{X0}" y="105" width="0" height="1.5" fill="url(#rule)">
+<rect x="{X0}" y="99" width="0" height="1.5" fill="url(#rule)">
   <animate attributeName="width" from="0" to="420" dur="1.1s" begin=".5s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1"/>
 </rect>
 
@@ -131,9 +131,13 @@ def build(theme):
   {idle}
 </g>
 
-<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" dur=".8s" begin="1.8s" fill="freeze"/>
-  <text class="meta" x="{X0}" y="{H - 30}">oaioil.cn · yuzhang-ai.github.io/Style-Notion/ · yuzhang-ai.github.io/ai-daily/</text>
+<g transform="translate(788 93)" stroke="{c['gold']}" fill="none">
+  <circle r="68" opacity=".44"/>
+  <circle r="63" stroke-width="3" pathLength="120" stroke-dasharray=".42 2.58" opacity=".74"/>
+  <path d="M-90 0H90 M0 -78V78" stroke-width=".7" opacity=".6"/>
+  {''.join(f'<ellipse rx="79" ry="29" transform="rotate({a})" opacity=".73"/>' for a in range(-54, 55, 18))}
+  <circle r="6" fill="{c['gold']}" stroke="none"/>
+  <circle r="4.5" cx="46" cy="-50" fill="{c['ink']}" stroke="none"/>
 </g>
 </svg>
 '''
@@ -143,6 +147,6 @@ def build(theme):
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for t in THEMES:
-        p = OUT / f"header-{t}.svg"
+        p = OUT / f"signature-{t}.svg"
         p.write_text(build(t), encoding="utf-8")
         print(p, p.stat().st_size, "bytes; cycle", f(timeline()[1]), "s")
